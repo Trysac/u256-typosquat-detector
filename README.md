@@ -13,8 +13,10 @@ See [docs/SECURITY.md](docs/SECURITY.md) for the threat model.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-typosquat-detector
+pip install "git+https://github.com/Trysac/u256-typosquat-detector"
 ```
 
 ## Usage
