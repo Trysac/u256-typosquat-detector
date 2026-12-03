@@ -9,5 +9,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Added the `skill/typosquat-detector/` agent skill (`SKILL.md`, references and a standalone script) to check package names.
 - Added typosquat detection for PyPI and npm package names with homoglyph, separator, affix, and distance rules.
 - Initial project structure from the factory utility template.

@@ -51,6 +51,10 @@ Exit codes: `0` no findings, `1` findings, `2` usage or invalid input.
 
 Names longer than 214 characters raise `TyposquatError('input_too_large')`. PyPI names must match the PEP 508 name regex case-insensitively; npm names must match the npm name regex after lowercasing. The `distance` rule applies only when both normalised names have at least 4 characters. The CLI accepts `--ecosystem pypi|npm` and `--popular FILE` (one name per line, at most 10,000 names and 1 MiB).
 
+## Agent skill
+
+`skill/typosquat-detector/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. It lets an agent check package names with a single standard-library script (`scripts/typosquat_detector.py`), without installing this package. Copy the folder into your agent's skills directory.
+
 ## Why not a broad dependency risk score
 
 A broad dependency risk score answers many questions. This library answers one: is this name imitating a popular package? It is offline, has no runtime dependencies, and reports the rule that fired.
