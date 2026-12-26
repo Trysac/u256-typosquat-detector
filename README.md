@@ -1,7 +1,6 @@
 # typosquat-detector
 
 [![CI](https://github.com/Trysac/u256-typosquat-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u256-typosquat-detector/actions/workflows/ci.yml)
-[![PyPI version](https://badge.fury.io/py/trysac-typosquat-detector.svg)](https://pypi.org/project/trysac-typosquat-detector/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
